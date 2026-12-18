@@ -2,6 +2,10 @@
 
 **The first source release contains Nova AI Bridge 0.2.0 (experimental).** The core engine, Native 4 editor, Asset Studio, Blender integration and platform export templates have not been published in this repository. A checkout cannot build a complete Nova Engine distribution.
 
+## Linux release status
+
+The Native 4 installer has not been attached to a GitHub Release. [Release preparation](release/native4/) includes the installation notes and the recorded installer checksum.
+
 ## Nova AI Bridge
 
 [bridge/nova.cjs](bridge/nova.cjs) is the source distribution for the local MCP adapter. It includes the GDScript editor plugin, the Python WebSocket client, command-line tools and protocol tests. The target is Nova 0.7 Native 4 on Linux with the Godot 4.7.2 editor API.
